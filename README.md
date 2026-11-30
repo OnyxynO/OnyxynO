@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sebastien_Etievant-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastien-etievant-82178342)
 [![Website](https://img.shields.io/badge/Web-interstice.work-181818?logo=safari&logoColor=white)](https://www.interstice.work)
-[![GitHub followers](https://img.shields.io/github/followers/OnyxynO?label=Follow&style=social)](https://github.com/OnyxynO)
 
 </div>
 
